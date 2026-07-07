@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Responsive Template</title>
+  <meta name="description" content="Template website responsif premium dengan tata letak modular menggunakan struktur group-div. Sangat mudah disesuaikan dan diatur ulang.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="fu.png">
+</head>
+<body>
+
+  <div class="group-layout">
+
+    <header class="group-div segment-header" id="header-nav">
+
+      <a href="#" class="logo-area">
+        <img src="fu.png" alt="Logo" class="logo-image" id="logo-img" data-static="fu.png" data-gif="fu.gif" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+        <div class="logo-fallback" style="display: none;">
+          <span class="logo-dot"></span>
+          <span class="logo-text">footbal-update</span>
+        </div>
+      </a>
+
+      <nav class="nav-area">
+        <button class="hamburger-btn" id="hamburger-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <div class="hamburger-icon-lines">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </div>
+
+          <div class="hamburger-icon-close">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="24" height="24" fill="currentColor">
+              <path d="M310.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L160 210.7 54.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L114.7 256 9.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 301.3l105.4 105.3c12.5 12.5 32.8 12.5 45.3 0s-12.5-32.8 0-45.3L205.3 256 310.6 150.6z"/>
+            </svg>
+          </div>
+          <div class="hamburger-icon-hover-svg">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="24" height="24" fill="currentColor">
+              <path d="M451 292.3C446.6 289.5 443.4 285.3 441.8 280.4C440.2 275.5 440.4 270.2 442.3 265.4L475.6 182C455.7 159.6 431 141.5 403.2 129.3L334.1 186.9C330.1 190.2 325.1 192 320 192C314.9 192 309.8 190.2 305.9 186.9L236.8 129.3C209 141.5 184.3 159.6 164.4 182L197.8 265.4C199.7 270.2 199.9 275.5 198.3 280.4C196.7 285.3 193.4 289.5 189.1 292.3L113 340.2C116 371.1 125.7 399.9 140.6 425.4L230.3 419.4C235.5 419.1 240.6 420.5 244.8 423.6C249 426.7 252 431 253.2 436.1L275.2 523.3C289.6 526.5 304.6 528.1 320 528.1C335.4 528.1 350.3 526.4 364.8 523.3L386.8 436.1C388.1 431.1 391 426.7 395.2 423.6C399.4 420.5 404.5 419.1 409.7 419.4L499.4 425.4C514.4 400 524.1 371.1 527 340.3L451 292.3zM320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320C64 178.6 178.6 64 320 64zM382 285C390.4 291.1 393.9 301.9 390.7 311.8L372.4 368.1C369.2 378 360 384.7 349.6 384.7L290.4 384.7C280 384.7 270.8 378 267.6 368.1L249.3 311.8C246.1 301.9 249.6 291.1 258 285L305.9 250.2C314.3 244.1 325.7 244.1 334.1 250.2L382 285z"/>
+            </svg>
+          </div>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#segmen-2" class="nav-link">media sosial</a></li>
+          <li><a href="#segmen-3" class="nav-link">tentang kami</a></li>
+          <li><a href="#segmen-4" class="nav-link">hubungi kami</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="group-div segment-1" id="segmen-1">
+      <div class="slide-container">
+        <img src="image/seg-1/halland.png" alt="Haaland" class="slide-img active">
+        <img src="image/seg-1/olise.png" alt="Olise" class="slide-img">
+        <img src="image/seg-1/kai.png" alt="Kai Havertz" class="slide-img">
+      </div>
+      
+      <img src="image/seg-1/grad.png" alt="Gradient Overlay" class="segment-gradient-overlay">
+      
+      <img src="image/seg-1/text.png" alt="Selamat Datang di Football Update" class="segment-text-overlay">
+    </div>
+
+    <div class="group-div segment-2" id="segmen-2">
+      <div class="social-title-group">
+        <img src="image/seg-1/line1.png" alt="Line" class="social-line top-line">
+        <img src="image/seg-1/text2.png" alt="Kunjungi Media Sosial Kami" class="social-text-img">
+        <img src="image/seg-1/line2.png" alt="Line" class="social-line bottom-line">
+      </div>
+      
+      <div class="social-grid">
+        <a href="https://whatsapp.com/channel/0029VakZJkWGpLHSK9YkGq1h" target="_blank" class="hover-img-card vini-card">
+          <img src="image/seg-1/vini.png" alt="WhatsApp Vini" class="card-img-default">
+          <img src="image/seg-1/vinihov.png" alt="" class="card-img-hover" aria-hidden="true">
+        </a>
+        
+        <a href="https://www.instagram.com/footbalupdatee?igsh=MWowODMyYTl1dzI2Mg==" target="_blank" class="hover-img-card yamal-card">
+          <img src="image/seg-1/yamal.png" alt="Instagram Yamal" class="card-img-default">
+          <img src="image/seg-1/yamalhov.png" alt="" class="card-img-hover" aria-hidden="true">
+        </a>
+      </div>
+    </div>
+
+    <div class="group-div segment-3" id="segmen-3">
+      <div class="banner-block">
+        <img src="image/seg-1/banner.png" alt="Football Update Banner" class="banner-bg-img">
+        <img src="image/seg-1/text3.png" alt="Only on Football Update - FIFA World Cup 2026" class="banner-text-img">
+      </div>
+
+      <div class="miniban-wrap">
+        <img src="image/seg-1/miniban.png" alt="Statistik Pemain, Berita Terkini, Streaming Sepak Bola" class="miniban-img">
+      </div>
+    </div>
+
+    <div class="group-div segment-4" id="segmen-4">
+      <div class="social-title-group">
+        <img src="image/seg-1/line1.png" alt="Line" class="social-line top-line">
+        <img src="image/seg-1/text4.png" alt="Ngobrol dengan Kami" class="social-text-img">
+        <img src="image/seg-1/line2.png" alt="Line" class="social-line bottom-line">
+      </div>
+
+      <div class="seg4-mini-grid">
+        <a href="https://chat.whatsapp.com/IJZ5HaHFbGMGn6FXodpUVI?mode=ems_copy_t" class="hover-img-card seg4-miniban-1">
+          <img src="image/seg-1/miniban1.png" alt="Mini Banner 1" class="card-img-default">
+          <img src="image/seg-1/miniban1hov.png" alt="" class="card-img-hover" aria-hidden="true">
+        </a>
+        <a href="https://chat.whatsapp.com/BFe8lzN13lD3Tj6uAxz0KA?mode=gi_t" class="hover-img-card seg4-miniban-2">
+          <img src="image/seg-1/miniban2.png" alt="Mini Banner 2" class="card-img-default">
+          <img src="image/seg-1/miniban2hov.png" alt="" class="card-img-hover" aria-hidden="true">
+        </a>
+      </div>
+
+      <div class="seg4-player-grid">
+        <a href="https://saweria.co/FootballUpdate" class="hover-img-card seg4-neymar">
+          <img src="image/seg-1/neymar.png" alt="Neymar" class="card-img-default">
+          <img src="image/seg-1/neymarhov.png" alt="" class="card-img-hover" aria-hidden="true">
+        </a>
+        <a href="https://ngl.link/footballupdate" class="hover-img-card seg4-mikel">
+          <img src="image/seg-1/mikel.png" alt="Mikel" class="card-img-default">
+          <img src="image/seg-1/mikelhov.png" alt="" class="card-img-hover" aria-hidden="true">
+        </a>
+      </div>
+    </div>
+
+    <footer class="group-div segment-footer" id="segmen-footer">
+      <img src="image/seg-1/footer.png" alt="© 2026 Football Update | All rights reserved" class="footer-img">
+    </footer>
+
+  </div>
+
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
